@@ -1,0 +1,1 @@
+export type StatesLoad = "error" | "load" | "succefull"|"idle";
